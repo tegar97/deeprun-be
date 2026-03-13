@@ -1,0 +1,20 @@
+# Binaries
+gpuku-auth
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build/test output
+*.test
+*.out
+coverage.out
+
+# Local app data
+data/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
